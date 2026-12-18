@@ -1,0 +1,11 @@
+models:
+  - name: t_customers
+    description: Customers model
+
+    columns:
+      - name: customer_id
+        description: Unique identifier for each customer
+        tests:
+          - not_null
+          - unique
+          

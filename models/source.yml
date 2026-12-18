@@ -1,0 +1,8 @@
+sources:
+  - name: s1
+    database: DEV_DB
+    schema: bronze
+    tables:
+      - name: orders
+      - name: payment
+      - name: customers
