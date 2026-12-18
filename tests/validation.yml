@@ -1,11 +1,28 @@
 models:
   - name: t_customers
-    description: Customers model
+    description: "Customers model"
 
     columns:
       - name: customer_id
-        description: Unique identifier for each customer
-        tests:
+        description: "Unique identifier for each customer"
+        data_tests:
           - not_null
           - unique
-          
+
+  - name: t_orders
+    description: "Orders model"
+
+    columns:
+      - name: order_id
+        description: "Unique identifier for each order"
+        data_tests:
+          - not_null
+          - unique
+
+      - name: customer_id
+        description: "Customer reference in orders"
+        data_tests:
+          - relationships:
+              arguments:
+                to: ref('t_customers')
+                field: customer_id
