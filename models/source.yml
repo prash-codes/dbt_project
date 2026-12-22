@@ -7,3 +7,4 @@ sources:
       - name: payment
       - name: customers
       - name: emp
+      - name: t_tickets
